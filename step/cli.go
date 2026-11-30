@@ -15,7 +15,7 @@ import (
 )
 
 const (
-	cliVersion    = "3.20.1"
+	cliVersion    = "3.20.3"
 	cliBinaryName = "bitrise-build-cache"
 	cliInstallDir = "/usr/local/bin"
 
